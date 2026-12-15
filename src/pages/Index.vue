@@ -1,9 +1,10 @@
 <template>
   <Layout>
     <main class="container">
-      <front-hero />
+      <!-- <front-hero /> -->
       <front-news />
       <catalog-block />
+      <catalog-downloads />
     </main>
 
     <section class="bg-gray-100">
@@ -47,9 +48,6 @@ import { hydrateNever, hydrateWhenIdle } from 'vue-lazy-hydration'
 
 export default {
   components: {
-    FrontHero: hydrateWhenIdle(() =>
-      import('~/components/blocks/FrontHero.vue')
-    ),
     FrontAdvantages: hydrateWhenIdle(() =>
       import('~/components/blocks/FrontAdvantages.vue')
     ),
@@ -58,6 +56,9 @@ export default {
     ),
     FrontNews: hydrateWhenIdle(() =>
       import('~/components/blocks/FrontNews.vue')
+    ),
+    CatalogDownloads: hydrateNever(() =>
+      import('~/components/blocks/CatalogDownloadsDetails.vue')
     ),
     CatalogBlock: hydrateWhenIdle(() =>
       import('~/components/blocks/CatalogBlock.vue')

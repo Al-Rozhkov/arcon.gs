@@ -261,3 +261,77 @@
 
 - id: disclosure.working-conditions
   value: Results of the special assessment of working conditions
+- id: downloads.title
+  value: Product catalogues
+
+- id: downloads.intro
+  value: Cutting tool specifications and product ranges in PDF format.
+
+- id: downloads.composites
+  value: Composite machining tools
+
+- id: downloads.composites-summary
+  value: Holemaking in composites and mixed-material stacks.
+
+- id: downloads.taps
+  value: Rotana machine taps
+
+- id: downloads.taps-summary
+  value: Tap selection for cutting metric threads.
+
+- id: downloads.download
+  value: Download catalogue
+
+- id: downloads.pending
+  value: PDF coming soon
+
+- id: downloads.composite-title
+  value: Precision holemaking in composites and mixed-material stacks
+
+- id: downloads.composite-intro
+  value: ARCONIT offers two tool sets for protruding-head and countersunk fasteners.
+
+- id: downloads.kit
+  value: Tools from both sets
+
+- id: downloads.drill
+  value: Twist drill
+
+- id: downloads.drill-text
+  value: Cuts cleanly through carbon and aramid fibres during pilot drilling.
+
+- id: downloads.reamer
+  value: Drill reamer
+
+- id: downloads.reamer-text
+  value: Enlarges and finishes the hole in one pass.
+
+- id: downloads.finishing-reamer
+  value: Reamer
+
+- id: downloads.finishing-reamer-text
+  value: In set 2, the reamer sizes the hole after countersinking.
+
+- id: downloads.saving
+  value: Set 1 uses a twist drill and a drill reamer to finish the hole in 2 steps, reducing jig assembly time by 30⁠–⁠40%.
+
+- id: downloads.tap-title
+  value: Machine taps for M1 to M20 threads
+
+- id: downloads.tap-intro
+  value: ROTANA taps for coarse and fine metric threads. The catalogue covers the TK series in cobalt high-speed steel (HSSE-Co) and the TP series in powder metallurgy high-speed steel (HSSE-PM).
+
+- id: downloads.geometry
+  value: Choosing tap geometry
+
+- id: downloads.blind
+  value: Blind holes
+
+- id: downloads.blind-text
+  value: A spiral flute tap carries chips out of the hole towards the shank.
+
+- id: downloads.through
+  value: Through holes
+
+- id: downloads.through-text
+  value: A spiral point tap pushes chips forward in the cutting direction.
