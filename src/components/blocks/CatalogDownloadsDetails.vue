@@ -4,13 +4,13 @@
       <a :href="catalog.pdf" download class="cover">
         <g-image
           v-if="catalog.title === 'compositeTitle'"
-          src="~/assets/img/catalog-composit.png"
+          src="~/assets/img/catalog-composit.jpg"
           width="900"
           :alt="$static.composites.value"
         />
         <g-image
           v-else
-          src="~/assets/img/catalog-rotana-taps.png"
+          src="~/assets/img/catalog-rotana-taps.jpg"
           width="900"
           :alt="$static.taps.value"
         />
