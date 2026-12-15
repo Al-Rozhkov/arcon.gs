@@ -289,49 +289,40 @@
   value: Precision holemaking in composites and mixed-material stacks
 
 - id: downloads.composite-intro
-  value: ARCONIT offers two tool sets for protruding-head and countersunk fasteners.
+  value: "OOO TsVM Arcon offers two sets of carbide tooling for high-productivity assembly with protruding-head fasteners and precision machining for countersunk fasteners."
 
-- id: downloads.kit
-  value: Tools from both sets
+- id: downloads.composite-coating
+  value: "The <strong>ARKONA500TAC</strong> tribological coating used in both sets preserves the original edge sharpness, provides ultra-low friction and machines holes without composite delamination or metal build-up."
 
-- id: downloads.drill
-  value: Twist drill
+- id: downloads.kit-1
+  value: "<strong>Set 1</strong> of two tools (twist drill + drill reamer) speeds up assembly by 30\u2060–\u206040% by machining in 2 passes without fixture re-setting. For pilot drilling and combined sizing of holes for protruding-head fasteners."
 
-- id: downloads.drill-text
-  value: Cuts cleanly through carbon and aramid fibres during pilot drilling.
-
-- id: downloads.reamer
-  value: Drill reamer
-
-- id: downloads.reamer-text
-  value: Enlarges and finishes the hole in one pass.
-
-- id: downloads.finishing-reamer
-  value: Reamer
-
-- id: downloads.finishing-reamer-text
-  value: In set 2, the reamer sizes the hole after countersinking.
-
-- id: downloads.saving
-  value: Set 1 uses a twist drill and a drill reamer to finish the hole in 2 steps, reducing jig assembly time by 30⁠–⁠40%.
+- id: downloads.kit-2
+  value: "<strong>Set 2</strong> of three tools (twist drill + countersink + reamer) provides precision accuracy, strict bore concentricity and a flush head seat without composite chipping. For drilling, countersinking and finish sizing of holes for countersunk fasteners."
 
 - id: downloads.tap-title
   value: Machine taps for M1 to M20 threads
 
 - id: downloads.tap-intro
-  value: ROTANA taps for coarse and fine metric threads. The catalogue covers the TK series in cobalt high-speed steel (HSSE-Co) and the TP series in powder metallurgy high-speed steel (HSSE-PM).
+  value: "ROTANA taps are designed for cutting metric threads with coarse and fine pitch. The catalogue presents two lines: <strong>TK</strong> series in cobalt high-speed steel <strong>HSSE-Co</strong> for general use and TP series in powder-metallurgy high-speed steel <strong>HSSE-PM</strong> for high loads and difficult-to-machine materials."
 
 - id: downloads.geometry
-  value: Choosing tap geometry
+  value: "Choosing tap geometry by hole type and chip behaviour"
 
 - id: downloads.blind
-  value: Blind holes
+  value: "Blind holes"
 
 - id: downloads.blind-text
-  value: A spiral flute tap carries chips out of the hole towards the shank.
+  value: "Spiral flute tap (carries chips out of the hole towards the shank)."
 
 - id: downloads.through
-  value: Through holes
+  value: "Through holes"
 
 - id: downloads.through-text
-  value: A spiral point tap pushes chips forward in the cutting direction.
+  value: "Spiral point tap (pushes chips forward in the cutting direction)."
+
+- id: downloads.straight
+  value: "Short-chipping materials (cast iron, brass)"
+
+- id: downloads.straight-text
+  value: "Straight flute tap (a universal solution for through and shallow blind holes)."

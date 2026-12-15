@@ -1,15 +1,43 @@
 <template>
   <section class="downloads" aria-labelledby="catalog-downloads-title">
-    <article v-for="catalog in catalogs" :key="catalog.pdf" class="catalog">
-      <a :href="catalog.pdf" download class="cover">
+    <article class="catalog">
+      <a href="/uploads/arconit_composit_2027.pdf" download class="cover">
         <g-image
-          v-if="catalog.title === 'compositeTitle'"
           src="~/assets/img/catalog-composit.jpg"
           width="900"
           :alt="$static.composites.value"
         />
+      </a>
+
+      <div class="details">
+        <div class="edition">ARCONIT · 2027</div>
+        <h3>{{ $static.compositeTitle.value }}</h3>
+        <p>{{ $static.compositeIntro.value }}</p>
+        <ol>
+          <li>
+            <div v-html="$static.kit1.value"></div>
+          </li>
+          <li>
+            <div v-html="$static.kit2.value"></div>
+          </li>
+        </ol>
+        <p v-html="$static.compositeCoating.value"></p>
+
+        <div class="actions">
+          <a href="/uploads/arconit_composit_2027.pdf" download class="download">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" />
+            </svg>
+            {{ $static.download.value }}
+          </a>
+          <span>PDF · 4,7 MB</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="catalog">
+      <a href="/uploads/rotana_taps_2027.pdf" download class="cover">
         <g-image
-          v-else
           src="~/assets/img/catalog-rotana-taps.jpg"
           width="900"
           :alt="$static.taps.value"
@@ -17,28 +45,34 @@
       </a>
 
       <div class="details">
-        <div class="edition">{{ catalog.brand }} · 2027</div>
-        <h3>{{ $static[catalog.title].value }}</h3>
-        <p>{{ $static[catalog.intro].value }}</p>
+        <div class="edition">ROTANA · 2027</div>
+        <h3>{{ $static.tapTitle.value }}</h3>
+        <p v-html="$static.tapIntro.value" />
 
-        <h4>{{ $static[catalog.subtitle].value }}</h4>
+        <h4>{{ $static.geometry.value }}</h4>
         <ol>
-          <li v-for="item in catalog.items" :key="item.name">
-            <strong>{{ $static[item.name].value }}</strong>
-            <span v-if="item.code" class="code">{{ item.code }}</span>
-            <div>{{ $static[item.text].value }}</div>
+          <li>
+            <strong>{{ $static.blind.value }}</strong>
+            <div>{{ $static.blindText.value }}</div>
+          </li>
+          <li>
+            <strong>{{ $static.through.value }}</strong>
+            <div>{{ $static.throughText.value }}</div>
+          </li>
+          <li>
+            <strong>{{ $static.straight.value }}</strong>
+            <div>{{ $static.straightText.value }}</div>
           </li>
         </ol>
-        <p v-if="catalog.note" class="saving">{{ $static[catalog.note].value }}</p>
 
         <div class="actions">
-          <a :href="catalog.pdf" download class="download">
+          <a href="/uploads/rotana_taps_2027.pdf" download class="download">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" />
             </svg>
             {{ $static.download.value }}
           </a>
-          <span>PDF · {{ catalog.size }} MB</span>
+          <span>PDF · 18,1 MB</span>
         </div>
       </div>
     </article>
@@ -47,18 +81,12 @@
 
 <static-query>
 query {
-  title: t(id: "downloads.title") { value }
   composites: t(id: "downloads.composites") { value }
   compositeTitle: t(id: "downloads.composite-title") { value }
   compositeIntro: t(id: "downloads.composite-intro") { value }
-  kit: t(id: "downloads.kit") { value }
-  drill: t(id: "downloads.drill") { value }
-  drillText: t(id: "downloads.drill-text") { value }
-  reamer: t(id: "downloads.reamer") { value }
-  reamerText: t(id: "downloads.reamer-text") { value }
-  finishingReamer: t(id: "downloads.finishing-reamer") { value }
-  finishingReamerText: t(id: "downloads.finishing-reamer-text") { value }
-  saving: t(id: "downloads.saving") { value }
+  compositeCoating: t(id: "downloads.composite-coating") { value }
+  kit1: t(id: "downloads.kit-1") { value }
+  kit2: t(id: "downloads.kit-2") { value }
   taps: t(id: "downloads.taps") { value }
   tapTitle: t(id: "downloads.tap-title") { value }
   tapIntro: t(id: "downloads.tap-intro") { value }
@@ -67,46 +95,11 @@ query {
   blindText: t(id: "downloads.blind-text") { value }
   through: t(id: "downloads.through") { value }
   throughText: t(id: "downloads.through-text") { value }
+  straight: t(id: "downloads.straight") { value }
+  straightText: t(id: "downloads.straight-text") { value }
   download: t(id: "downloads.download") { value }
 }
 </static-query>
-
-<script>
-export default {
-  data() {
-    return {
-      catalogs: [
-        {
-          brand: 'ARCONIT',
-          title: 'compositeTitle',
-          intro: 'compositeIntro',
-          subtitle: 'kit',
-          items: [
-            { name: 'drill', code: 'XD.2SS.800.001D0400 TAC', text: 'drillText' },
-            { name: 'reamer', code: 'XD.SR.800.001D0400 TAC', text: 'reamerText' },
-            { name: 'finishingReamer', code: 'XD.3C.800.001', text: 'finishingReamerText' }
-          ],
-          note: 'saving',
-          pdf: '/uploads/arconit_composit_2027.pdf',
-          size: '4,7'
-        },
-        {
-          brand: 'ROTANA',
-          title: 'tapTitle',
-          intro: 'tapIntro',
-          subtitle: 'geometry',
-          items: [
-            { name: 'blind', text: 'blindText' },
-            { name: 'through', text: 'throughText' }
-          ],
-          pdf: '/uploads/rotana_taps_2027.pdf',
-          size: '18,1'
-        }
-      ]
-    }
-  }
-}
-</script>
 
 <style lang="scss" scoped>
 .catalog {
@@ -190,16 +183,6 @@ li {
   strong {
     color: $body-color;
   }
-}
-
-.code {
-  font-size: .875rem;
-  margin-bottom: .25rem;
-}
-
-.saving {
-  color: $accent;
-  font-weight: bold;
 }
 
 .actions {
