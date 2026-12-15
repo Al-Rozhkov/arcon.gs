@@ -57,7 +57,7 @@ export default {
     FrontNews: hydrateWhenIdle(() =>
       import('~/components/blocks/FrontNews.vue')
     ),
-    CatalogDownloads: hydrateNever(() =>
+    CatalogDownloads: hydrateWhenIdle(() =>
       import('~/components/blocks/CatalogDownloadsDetails.vue')
     ),
     CatalogBlock: hydrateWhenIdle(() =>
