@@ -81,7 +81,7 @@ export default {
 
 <style lang="scss" scoped>
 .news-teasers {
-  margin: 0 -15px 3rem;
+  margin: 2rem -15px 3rem;
   backface-visibility: unset !important;
 }
 
@@ -114,7 +114,7 @@ export default {
 
 @include media-breakpoint-up(md) {
   .news-teasers {
-    margin: 0 -15px 4rem;
+    margin: 3rem -15px 4rem;
   }
 
   .glide__arrow--left {
@@ -127,7 +127,7 @@ export default {
 
 @include media-breakpoint-up(lg) {
   .news-teasers {
-    margin: 0 -30px 6rem;
+    margin: 3rem -30px 6rem;
   }
 
   .glide__arrow--left {
